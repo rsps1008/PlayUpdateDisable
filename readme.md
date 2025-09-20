@@ -32,16 +32,9 @@
 
 ## 安裝方式
 
-1. 將專案資料夾整包複製/下載到裝置（建議放 /data/adb/modules/PlayUpdateDisable）
-2. 給予腳本執行權限
-   ```sh
-   chmod +x /data/adb/modules/PlayUpdateDisable/customize.sh
-   chmod +x /data/adb/modules/PlayUpdateDisable/scripts/*.sh
-   ```
-3. 以 root 權限執行初始化：
-   ```sh
-   sh /data/adb/modules/PlayUpdateDisable/customize.sh
-   ```
+- **請直接透過 [KernelSU](https://kernelsu.org/zh/) App 安裝本模組壓縮檔（zip）**
+- 安裝後可於 KernelSU App 直接啟用、停用或移除模組
+- 如需自訂腳本內容，可在裝置內修改檔案，並重啟模組生效
 
 ---
 
@@ -119,16 +112,9 @@ A simple module/script to disable/enable Google Play Store auto-update and self-
 
 ## Installation
 
-1. Copy the entire project to your device (recommend /data/adb/modules/PlayUpdateDisable)
-2. Grant execution permission
-   ```sh
-   chmod +x /data/adb/modules/PlayUpdateDisable/customize.sh
-   chmod +x /data/adb/modules/PlayUpdateDisable/scripts/*.sh
-   ```
-3. Run the installer as root:
-   ```sh
-   sh /data/adb/modules/PlayUpdateDisable/customize.sh
-   ```
+- **Install this module zip file via the [KernelSU](https://kernelsu.org/zh/) App directly**
+- After installation, enable/disable/remove the module in KernelSU App as needed
+- To customize scripts, edit files on your device and restart the module to take effect
 
 ---
 
