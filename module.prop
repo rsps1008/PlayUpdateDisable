@@ -1,0 +1,6 @@
+id=PlayUpdateDisable
+name=Google Play Update Disable
+version=0.1
+versionCode=1
+author=rsps1008
+description=音量鍵切換谷歌商店自動更新元件 Use the volume keys to toggle the Google Play Store auto-update components(enable/disable)
